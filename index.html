@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PesoPal — Travel Currency, Bill, and Unit Converter</title>
+<meta name="description" content="PesoPal helps travelers compare paying by card or cash, split the tip, and convert currency, temperature, distance, and weight — all in one app.">
+<link rel="icon" type="image/png" href="assets/app-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <img src="assets/app-icon.png" alt="" class="brand-icon">
+      <span>PesoPal</span>
+    </a>
+    <a class="btn btn-primary btn-small" href="#download">Download</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <img src="assets/app-icon.png" alt="PesoPal app icon" class="hero-icon">
+      <h1>Spend smarter, wherever you travel.</h1>
+      <p class="hero-tagline">
+        Instantly see if card or cash is cheaper, split the tip, and convert currency,
+        temperature, distance, and weight — all in one simple app.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#download">Download on the App Store</a>
+      </div>
+      <p class="hero-note">Works with any country's currency — MXN, CAD, EUR, and more — with USD as your home base.</p>
+    </div>
+  </section>
+
+  <section class="screenshots">
+    <div class="wrap">
+      <div class="screenshot-row">
+        <figure class="screenshot-card">
+          <img src="assets/screenshot-currency.png" alt="PesoPal currency conversion screen">
+          <figcaption>Currency</figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <img src="assets/screenshot-bill.png" alt="PesoPal bill and tip splitting screen">
+          <figcaption>Bill &amp; Tip</figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <img src="assets/screenshot-units.png" alt="PesoPal unit conversion screen">
+          <figcaption>Units</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="wrap">
+      <h2 class="section-title">Everything you need to travel smart</h2>
+      <div class="feature-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-blue">$</div>
+          <h3>Currency, made simple</h3>
+          <p>
+            See today's live exchange rate at a glance, then convert between your local
+            currency and USD with a single tap — no separate "from" and "to" fields to juggle.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-green">✓</div>
+          <h3>Split the bill, pick the cheaper option</h3>
+          <p>
+            Enter your restaurant bill and PesoPal calculates the tip, the total, and —
+            the important part — whether paying with a card or with cash actually costs
+            you less once foreign transaction fees are factored in. It even flags when a
+            shop's quoted exchange rate is worse than the real market rate.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-orange">⇄</div>
+          <h3>Unit conversions for the road</h3>
+          <p>
+            Temperature, distance, and weight converters mean you'll never have to guess
+            what 32°C or 100 km feels like, or whether that "5 kg" bag fits your airline's
+            carry-on limit.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap">
+      <h2 class="section-title">Why PesoPal</h2>
+      <ul class="why-list">
+        <li>Works with any country's currency, anywhere in the world</li>
+        <li>No account, no login, no ads</li>
+        <li>Live exchange rates, refreshed with one tap</li>
+        <li>Clean, fast, distraction-free design</li>
+        <li>Built by a traveler, for travelers</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap download-inner">
+      <h2>Ready to travel smarter?</h2>
+      <p>PesoPal is coming soon to the App Store.</p>
+      <a class="btn btn-primary" href="#">Download on the App Store</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year"></span> PesoPal</span>
+    <span class="footer-sep">·</span>
+    <span>Built by Bruno</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
