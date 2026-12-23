@@ -2,12 +2,20 @@
 
 Marketing landing page for [PesoPal](https://github.com/azbarks/ConvertIt) — the iOS travel companion app for currency, bill/tip, and unit conversion.
 
-Static site: `index.html` + `styles.css`, no build step or dependencies.
+Static site, no build step or dependencies. To be published as GitHub repo **PesoPal-Website**
+with GitHub Pages → https://azbarks.github.io/PesoPal-Website — `../app_web/index.html` links to
+`help.html`, so keep that repo name and filename.
 
 ## Structure
 
-- `index.html` — page content
-- `styles.css` — all styling
+- `index.html` — landing page
+- `help.html` — how to use the app (Currency / Units / Bill / Admin tabs, tip, card-or-cash,
+  quoted rate); keep in sync with the app's behavior
+- `privacy.html` — App Store privacy-policy URL. Must match the app: the only network call is the
+  daily exchange-rate fetch from open.er-api.com; settings are on-device only (UserDefaults); no permissions
+- `support.html` — App Store support URL (email azbarks@gmail.com)
+- `styles.css` — shared styling (header with Help / Privacy / Support links, footer)
+- `pages.css` — extra styling for the help, privacy and support pages
 - `assets/` — app icon and App Store screenshots (pulled from the PesoPal Xcode project)
 
 ## Local preview

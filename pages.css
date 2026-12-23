@@ -1,0 +1,228 @@
+/* PesoPal — styles for the Help, Privacy and Support pages.
+   Loaded after styles.css and uses its tokens (--blue, --ink, --ink-soft, --card, --border). */
+
+.page-hero {
+  padding: 56px 0 36px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 48px;
+}
+.eyebrow {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.page-hero h1 {
+  font-size: 40px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 8px 0 12px;
+}
+.page-hero p {
+  margin: 0;
+  max-width: 620px;
+  font-size: 18px;
+  color: var(--ink-soft);
+}
+
+/* Help layout: sidebar + content */
+.help-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 48px;
+  align-items: start;
+  padding-bottom: 72px;
+}
+.help-sidebar {
+  position: sticky;
+  top: 88px;
+}
+.help-sidebar nav { display: flex; flex-direction: column; gap: 2px; }
+.help-sidebar a {
+  color: var(--ink-soft);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: 9px;
+  text-decoration: none;
+}
+.help-sidebar a:hover { background: rgba(0, 122, 255, 0.08); color: var(--blue); }
+.section-group {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 16px 12px 4px;
+}
+
+.help-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 88px;
+}
+.help-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 26px;
+  letter-spacing: -0.01em;
+  margin: 0 0 20px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--border);
+}
+.section-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.icon-blue   { background: var(--blue); }
+.icon-green  { background: var(--green); }
+.icon-orange { background: var(--orange); }
+.icon-gray   { background: #8e8e93; }
+
+.help-section h3 { font-size: 18px; margin: 24px 0 8px; }
+.help-section p,
+.help-section li {
+  font-size: 16px;
+  color: var(--ink-soft);
+  max-width: 64ch;
+}
+.help-section p { margin: 0 0 12px; }
+.help-section ul,
+.help-section ol { margin: 8px 0 12px; padding-left: 22px; }
+.help-section li { margin-bottom: 6px; }
+.help-section strong { color: var(--ink); }
+.help-section a,
+.policy-body a { color: var(--blue); }
+
+.tip {
+  background: rgba(0, 122, 255, 0.07);
+  border-left: 3px solid var(--blue);
+  border-radius: 0 10px 10px 0;
+  padding: 14px 18px;
+  margin: 16px 0;
+  font-size: 15px;
+  color: var(--ink);
+  max-width: 64ch;
+}
+.tip strong { color: var(--blue); }
+
+.field-table {
+  width: 100%;
+  max-width: 640px;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin: 12px 0 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.field-table th {
+  text-align: left;
+  background: rgba(0, 122, 255, 0.07);
+  color: var(--blue);
+  padding: 9px 14px;
+}
+.field-table td {
+  padding: 9px 14px;
+  border-top: 1px solid var(--border);
+  color: var(--ink-soft);
+  vertical-align: top;
+}
+.field-table td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
+
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.faq-item summary {
+  padding: 15px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; color: var(--blue); font-size: 20px; line-height: 1; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item[open] summary { border-bottom: 1px solid var(--border); }
+.faq-body { padding: 14px 20px; color: var(--ink-soft); font-size: 15px; }
+.faq-body p { margin: 0 0 8px; }
+
+/* Privacy */
+.policy-body { max-width: 700px; padding-bottom: 72px; }
+.policy-body h2 {
+  font-size: 21px;
+  margin: 36px 0 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.policy-body p,
+.policy-body li { color: var(--ink-soft); font-size: 16px; }
+.policy-body ul { padding-left: 22px; }
+.highlight-box {
+  background: rgba(52, 199, 89, 0.10);
+  border-radius: 16px;
+  padding: 22px 26px;
+  margin-bottom: 8px;
+}
+.highlight-box p { margin: 0; color: var(--ink); font-weight: 600; font-size: 18px; }
+.highlight-box span { display: block; margin-top: 6px; color: var(--ink-soft); font-size: 15px; }
+
+/* Support */
+.support-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.support-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+.card-emoji { font-size: 30px; display: block; margin-bottom: 10px; }
+.support-card h2 { font-size: 21px; margin: 0 0 8px; }
+.support-card p { color: var(--ink-soft); font-size: 15px; margin: 0 0 18px; }
+.include-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  max-width: 620px;
+}
+.include-box h3 { margin: 0 0 12px; font-size: 18px; }
+.include-box ul { margin: 0; padding-left: 20px; color: var(--ink-soft); font-size: 15px; }
+.include-box li { margin-bottom: 6px; }
+.response-note { margin: 32px 0 72px; color: var(--ink-soft); font-style: italic; font-size: 15px; }
+.btn-outline {
+  background: transparent;
+  color: var(--blue);
+  border: 1.5px solid var(--blue);
+  padding: 10px 20px;
+  font-size: 16px;
+}
+.btn-outline:hover { background: rgba(0, 122, 255, 0.08); }
+
+@media (max-width: 760px) {
+  .page-hero h1 { font-size: 30px; }
+  .help-layout { grid-template-columns: 1fr; }
+  .help-sidebar { display: none; }
+  .support-grid { grid-template-columns: 1fr; }
+  .field-table td:first-child { white-space: normal; }
+}
