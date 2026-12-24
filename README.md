@@ -32,5 +32,5 @@ This is plain static HTML/CSS, so it can be hosted anywhere — GitHub Pages, Ne
 
 ## To do
 
-- [ ] Swap the "Download on the App Store" button link to the live App Store listing once approved
-- [ ] Replace with the official Apple "Download on the App Store" badge artwork once the app is live (currently a plain styled button since the app isn't published yet)
+- [ ] Swap the two "Coming soon to the App Store" labels in `index.html` for a button linking to the live App Store listing once approved
+- [ ] Replace with the official Apple "Download on the App Store" badge artwork once the app is live (currently a plain "Coming soon" label since the app isn't published yet)
