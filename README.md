@@ -3,7 +3,7 @@
 Marketing landing page for [PesoPal](https://github.com/azbarks/ConvertIt) — the iOS travel companion app for currency, bill/tip, and unit conversion.
 
 Static site, no build step or dependencies. To be published as GitHub repo **PesoPal-Website**
-with GitHub Pages → https://azbarks.github.io/PesoPal-Website — `../app_web/index.html` links to
+with GitHub Pages → https://azbarks.github.io/PesoPal-Website — `../../../app_web/index.html` links to
 `help.html`, so keep that repo name and filename.
 
 ## Structure
