@@ -1,9 +1,9 @@
-# PesoPal Website
+# Bucks Abroad Website
 
-Marketing landing page for [PesoPal](https://github.com/azbarks/ConvertIt) — the iOS travel companion app for currency, bill/tip, and unit conversion.
+Marketing landing page for [Bucks Abroad](https://github.com/azbarks/ConvertIt) — the iOS travel companion app for currency, bill/tip, and unit conversion.
 
-Static site, no build step or dependencies. To be published as GitHub repo **PesoPal-Website**
-with GitHub Pages → https://azbarks.github.io/PesoPal-Website — `../../../app_web/index.html` links to
+Static site, no build step or dependencies. To be published as GitHub repo **BucksAbroad-Website**
+with GitHub Pages → https://azbarks.github.io/BucksAbroad-Website — `../../../app_web/index.html` links to
 `help.html`, so keep that repo name and filename.
 
 ## Structure
@@ -16,7 +16,7 @@ with GitHub Pages → https://azbarks.github.io/PesoPal-Website — `../../../ap
 - `support.html` — App Store support URL (email azbarks@gmail.com)
 - `styles.css` — shared styling (header with Help / Privacy / Support links, footer)
 - `pages.css` — extra styling for the help, privacy and support pages
-- `assets/` — app icon and App Store screenshots (pulled from the PesoPal Xcode project)
+- `assets/` — app icon and App Store screenshots (pulled from the Bucks Abroad Xcode project)
 
 ## Local preview
 
